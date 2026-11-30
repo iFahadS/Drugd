@@ -1,2 +1,0 @@
-# Drugd
-Dose adjustment app
